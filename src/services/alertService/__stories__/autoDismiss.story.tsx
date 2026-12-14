@@ -12,7 +12,7 @@ export const AutoDismiss = () => {
   const conf = {
     autoDismiss: true,
     title: 'test',
-    appearance: 'info',
+    appearance: 'success',
     message: 'test message',
     dismissIn: 8000,
     actions: [

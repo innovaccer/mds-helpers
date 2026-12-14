@@ -27,7 +27,7 @@
     "@babel/plugin-proposal-class-properties": "^7.8.3",
     "@babel/preset-env": "^7.8.7",
     "@babel/preset-typescript": "^7.8.3",
-    "@innovaccer/design-system": "latest",
+    "@innovaccer/design-system": "^4.30.7",
     "@rollup/plugin-alias": "^3.0.1",
     "@rollup/plugin-commonjs": "^11.0.2",
     "@rollup/plugin-json": "^4.0.2",
@@ -93,7 +93,7 @@
     "react-addons-css-transition-group": "^15.6.2"
   },
   "peerDependencies": {
-    "@innovaccer/design-system": "latest"
+    "@innovaccer/design-system": ">=3.1.0"
   },
   "bugs": "https://github.com/innovaccer/mds-helpers/issues",
   "homepage": "https://innovaccer.github.io/mds-helpers",
